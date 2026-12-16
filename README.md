@@ -28,7 +28,7 @@ Combines World Happiness Report data (2015–2019) with population and land area
 - Found that wealth and health matter most, while population and land area have almost no relationship to happiness
 - **Linear regression explained 76% of the differences in happiness scores**, beating a random forest
 
-**Tools:** Python, pandas, Selenium, seaborn, Matplotlib, scikit-learn, Pytorch
+**Tools:** Python, pandas, Selenium, seaborn, Matplotlib, scikit-learn
 
 ---
 
